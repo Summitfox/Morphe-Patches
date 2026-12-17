@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-16T23:14:39",
-  "description": "## 1.0.0 (2026-12-16)\n\n### ✨ New Features\n\n* add Paper.io 2 Free Store patch (v1.0.0) ([4d1c414](https://github.com/Summitfox/Morphe-Patches/commit/4d1c414192c1965c8f8f3b09ffb5366a28107cf4))",
-  "download_url": "https://github.com/Summitfox/Morphe-Patches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-17T02:13:14",
+  "description": "## [1.0.1](https://github.com/Summitfox/Morphe-Patches/compare/v1.0.0...v1.0.1) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* remove network hooks so Paper.io 2 connects normally ([826886c](https://github.com/Summitfox/Morphe-Patches/commit/826886cc95cc90bf469bbd9ded716acb3595ee94))",
+  "download_url": "https://github.com/Summitfox/Morphe-Patches/releases/download/v1.0.1/patches-1.0.1.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
