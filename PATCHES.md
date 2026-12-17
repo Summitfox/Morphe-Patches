@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.1** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -10,6 +10,6 @@
 
 | Patch | Details |
 |---|---|
-| **Free Store** | Bypasses Google Play Billing for Paper.io 2. |
+| **Free Store** | Bypasses Google Play Billing for Paper.io 2. Enable Airplane Mode when making purchases. |
 
 ---
